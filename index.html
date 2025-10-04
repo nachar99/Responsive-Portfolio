@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/ac5d68a991.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>Abdul Al-Nachar Responsive Portfolio</title>
+  </head>
+  <body class="m-0 overflow-x-hidden">
+    <header
+      id="header"
+      class="bg-gray-800 sticky p-2 w-screen top-0 z-50 fixed top-0 left-0 right-0"
+    >
+      <nav class="flex flex-row py-3 px-4 sm:px-6 lg:px-5 justify-between">
+        <div class="text-white">
+          <i class="fa-solid fa-code mr-1"></i>Abdul Al-Nachar
+        </div>
+        <ul class="flex flex-row gap-4 text-gray-300">
+          <li>
+            <a href="#header"><i class="fa-solid fa-house mr-1"></i>Home</a>
+          </li>
+          <li>
+            <a href="#projects"
+              ><i class="fa-solid fa-folder mr-1"></i>Projects</a
+            >
+          </li>
+          <li>
+            <a href="#skills"><i class="fa-solid fa-gears mr-1"></i>Skills</a>
+          </li>
+          <li>
+            <a href="#about"><i class="fa-solid fa-user mr-1"></i>About</a>
+          </li>
+          <li>
+            <a href="#contact"
+              ><i class="fa-solid fa-envelope mr-1"></i>Contact</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section
+        class="flex flex-row flex-wrap-reverse py-48 pl-12 pr-90 bg-red-400 gap-9 justify-evenly bg-gradient-to-br from-[#3f67b0] via-[#5651b7] to-[#55327f]"
+      >
+        <div class="flex flex-col gap-4 text-white">
+          <h2 class="font-bold text-6xl">
+            Welcome to My<br />
+            Digital Background
+          </h2>
+          <p class="text-lg">
+            I'm Abdul Al-Nachar, a passionate full-stack developer who<br />
+            transforms ideas into interactive web experiences
+          </p>
+          <div class="flex flex-row gap-4 justify-start text-sm">
+            <a
+              class="bg-gradient-to-br from-[#3f67b0] to-[#55327f] rounded-3xl py-2 px-6"
+              href="https://github.com/nachar99"
+              target="_blank"
+              ><i class="fa-solid fa-eye mr-1"></i>View My Work</a
+            >
+            <a class="border rounded-full py-2 px-6"
+              ><i class="fa-solid fa-download mr-1"></i>Download Resume</a
+            >
+          </div>
+        </div>
+        <div class="flex flex-col justify-evenly">
+          <i class="fa-solid fa-laptop-code text-9xl text-gray-300"></i>
+        </div>
+      </section>
+      <section id="projects" class="flex flex-col p-6 gap-4 mb-8 flex-wrap">
+        <div class="flex flex-col items-center">
+          <h2 class="text-4xl font-bold">Featured Projects</h2>
+          <i
+            class="fa-solid fa-minus inline-block text-7xl bg-gradient-to-br from-[#3f67b0] via-[#5651b7] to-[#55327f] bg-clip-text text-transparent"
+          >
+          </i>
+          <p class="text-sm">
+            Innovative solutions that showcase my technical expertise
+          </p>
+        </div>
+        <div class="flex flex-row justify-center gap-6 flex-wrap">
+          <article
+            class="bg-white rounded-2xl shadow-xl ring-1 ring-black/5 overflow-hidden w-90"
+          >
+            <div
+              class="bg-[#2f9264] text-white px-6 py-4 flex items-center gap-3 rounded-t-2xl"
+            >
+              <i class="fa-solid fa-seedling text-xl"></i>
+              <h3 class="text-2xl font-semibold">EcoTracker App</h3>
+            </div>
+
+            <div class="px-6 py-6">
+              <p class="text-gray-700 leading-relaxed">
+                A responsive web application that helps users track their carbon
+                footprint with interactive charts and gamification features.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#0d6efd] text-sm"
+                  >React</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#0d6efd] text-sm"
+                  >Node.js</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#0d6efd] text-sm"
+                  >MongoDB</span
+                >
+                <span class="px-3 py-1 rounded-full text-white bg-white text-sm"
+                  >empty</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#0d6efd] text-sm"
+                  >D3.js</span
+                >
+              </div>
+            </div>
+
+            <div class="border-t bg-white/70 px-6 py-4 flex items-center gap-4">
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-[#0d6efd] text-[#0d6efd] hover:bg-[#0d6efd]/10 transition"
+              >
+                <i class="fa-regular fa-compass"></i> Live Site
+              </a>
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-gray-300 text-gray-700 hover:bg-gray-50 transition"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </article>
+          <article
+            class="bg-white rounded-2xl shadow-xl ring-1 ring-black/5 overflow-hidden w-90"
+          >
+            <div
+              class="bg-[#29d0f1] text-white px-6 py-4 flex items-center gap-3 rounded-t-2xl"
+            >
+              <i class="fa-solid fa-sliders text-xl"></i>
+              <h3 class="text-2xl font-semibold">TaskFlow Dashboard</h3>
+            </div>
+
+            <div class="px-6 py-6">
+              <p class="text-gray-700 leading-relaxed">
+                A modern project management dashboard with real-time
+                collaboration features and animated data visualizations.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#1a8755] text-sm"
+                  >Vue.js</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#1a8755] text-sm"
+                  >Express.js</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#1a8755] text-sm"
+                  >Socket.io</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-white bg-[#1a8755] text-sm"
+                  >Chart.js</span
+                >
+              </div>
+            </div>
+
+            <div class="border-t bg-white/70 px-6 py-4 flex items-center gap-4">
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-[#0d6efd] text-[#0d6efd] hover:bg-[#0d6efd]/10 transition"
+              >
+                <i class="fa-regular fa-compass"></i> Live Site
+              </a>
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-gray-300 text-gray-700 hover:bg-gray-50 transition"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </article>
+          <article
+            class="bg-white rounded-2xl shadow-xl ring-1 ring-black/5 overflow-hidden w-90"
+          >
+            <div
+              class="bg-[#f0b709] text-white px-6 py-4 flex items-center gap-3 rounded-t-2xl"
+            >
+              <i class="fa-solid fa-utensils text-xl"></i>
+              <h3 class="text-2xl font-semibold">Recipe Finder PWA</h3>
+            </div>
+
+            <div class="px-6 py-6">
+              <p class="text-gray-700 leading-relaxed">
+                A progressive web app that suggests recipes based on available
+                ingredients with offline functionality.
+              </p>
+
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span
+                  class="px-3 py-1 rounded-full text-black bg-[#fec008] text-sm"
+                  >JavaScript</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-black bg-[#fec008] text-sm"
+                  >Service Workers</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-black bg-[#fec008] text-sm"
+                  >Firebase</span
+                >
+                <span
+                  class="px-3 py-1 rounded-full text-black bg-[#fec008] text-sm"
+                  >API Integration</span
+                >
+              </div>
+            </div>
+
+            <div class="border-t bg-white/70 px-6 py-4 flex items-center gap-4">
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-[#0d6efd] text-[#0d6efd] hover:bg-[#0d6efd]/10 transition"
+              >
+                <i class="fa-regular fa-compass"></i> Live Site
+              </a>
+              <a
+                href="#"
+                class="inline-flex items-center gap-2 rounded-full border px-4 py-2 border-gray-300 text-gray-700 hover:bg-gray-50 transition"
+              >
+                <i class="fa-brands fa-github"></i> GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="skills" class="bg-gray-100 flex flex-col py-8 px-32 gap-16">
+        <div class="flex flex-col gap-1 place-items-center">
+          <h1 class="text-3xl font-bold">My Technical Arsenal</h1>
+          <i
+            class="fa-solid fa-minus inline-block text-5xl bg-gradient-to-br from-[#3f67b0] via-[#5651b7] to-[#55327f] bg-clip-text text-transparent"
+          >
+          </i>
+          <p class="text-gray-700">
+            Technologies and tools I use to bring ideas to life
+          </p>
+        </div>
+        <div class="flex flex-row gap-1 justify-center gap-8 flex-wrap">
+          <article
+            class="hover:bg-gray-100 bg-white rounded-lg shadow-xl ring-1 ring-black/5 overflow-hidden px-1 py-16 flex flex-col gap-4 h-90 w-60 items-center text-center"
+          >
+            <i class="fa-brands fa-html5 text-5xl" style="color: #6013e7"></i>
+            <h1 class="text-2xl font-semibold">Frontend Development</h1>
+            <p class="text-gray-700">
+              HTML5, CSS3, JavaScript<br />
+              ES6+, React, Vue.js,<br />
+              TypeScript, Bootstrap,<br />
+              Tailwind CSS
+            </p>
+          </article>
+          <article
+            class="hover:bg-gray-100 bg-white rounded-lg shadow-xl ring-1 ring-black/5 overflow-hidden px-1 py-16 flex flex-col gap-4 h-90 w-60 items-center text-center"
+          >
+            <i class="fa-solid fa-server text-5xl" style="color: #6013e7"></i>
+            <h1 class="text-2xl font-semibold">Backend Development</h1>
+            <p class="text-gray-700">
+              Node.js, Express.js,<br />
+              Python, Django, RESTful<br />
+              APIs, GraphQL, JWT<br />
+              Authentication
+            </p>
+          </article>
+          <article
+            class="hover:bg-gray-100 bg-white rounded-lg shadow-xl ring-1 ring-black/5 overflow-hidden px-1 py-16 flex flex-col gap-4 h-90 w-60 items-center text-center"
+          >
+            <i class="fa-solid fa-database text-5xl" style="color: #6013e7"></i>
+            <h1 class="text-2xl font-semibold">
+              Database &<br />
+              Cloud
+            </h1>
+            <p class="text-gray-700">
+              MongoDB, PostgreSQL,<br />
+              MySQL, Firebase, AWS,<br />
+              Google Cloud, Docker, Git
+            </p>
+          </article>
+          <article
+            class="hover:bg-gray-100 bg-white rounded-lg shadow-xl ring-1 ring-black/5 overflow-hidden px-1 py-16 flex flex-col gap-4 h-90 w-60 items-center text-center"
+          >
+            <i
+              class="fa-solid fa-paint-brush text-5xl"
+              style="color: #6013e7"
+            ></i>
+            <h1 class="text-2xl font-semibold">Design & Tools</h1>
+            <p class="text-gray-700">
+              Figma, Adobe XD,<br />
+              Responsive Design,<br />
+              Accessibility,<br />
+              Performance<br />
+              Optimization
+            </p>
+          </article>
+        </div>
+      </section>
+      <section
+        id="about"
+        class="px-32 py-16 flex flex-row gap-1 bg-white justify-center"
+      >
+        <div class="w-1/2 flex flex-col gap-4">
+          <h2 class="text-3xl font-bold">About Me</h2>
+          <i
+            class="self-center fa-solid fa-minus inline-block text-5xl bg-gradient-to-br from-[#3f67b0] via-[#5651b7] to-[#55327f] bg-clip-text text-transparent"
+          >
+          </i>
+          <h3 class="font-semibold text-xl">
+            Hi! I'm Abdul, a full-stack developer with 3+ years of<br />
+            experience creating digital solutions that make a difference.
+          </h3>
+          <p class="font-normal text-base">
+            My journey began with a Computer Science degree, but my real<br />
+            education happened through countless hours of coding, debugging,<br />
+            and building projects that solve real-world problems.
+          </p>
+          <p class="font-normal text-base">
+            When I'm not coding, you'll find me exploring new technologies,<br />
+            contributing to open source projects, or sharing my knowledge
+            through<br />
+            tech blog posts and mentoring fellow developers.
+          </p>
+        </div>
+        <div class="w-1/2 py-8 flex flex-row flex-wrap gap-4">
+          <div
+            class="hover:bg-gray-100 gap-3 shadow-lg ring-1 ring-black/5 overflow-hidden p-1 flex flex-col justify-center items-center w-76 h-38"
+          >
+            <p class="text-blue-600 font-bold text-5xl">3+</p>
+            <p class="text-gray-600">Years Experience</p>
+          </div>
+          <div
+            class="hover:bg-gray-100 gap-3 rounded-lg shadow-lg ring-1 ring-black/5 overflow-hidden p-1 flex flex-col justify-center items-center w-76 h-38"
+          >
+            <p class="text-blue-600 font-bold text-5xl">25+</p>
+            <p class="text-gray-600">Project Completed</p>
+          </div>
+          <div
+            class="hover:bg-gray-100 gap-3 rounded-lg shadow-lg ring-1 ring-black/5 overflow-hidden p-1 flex flex-col justify-center items-center w-76 h-38"
+          >
+            <p class="text-blue-600 font-bold text-5xl">98%</p>
+            <p class="text-gray-600">Client Satisfaction</p>
+          </div>
+          <div
+            class="hover:bg-gray-100 gap-3 rounded-lg shadow-lg ring-1 ring-black/5 overflow-hidden p-1 flex flex-col justify-center items-center w-76 h-38"
+          >
+            <p class="text-blue-600 font-bold text-5xl">150+</p>
+            <p class="text-gray-600">GitHub Contributions</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" class="grid bg-gray-900 pt-32 gap-6">
+      <h2 class="text-3xl font-bold text-white text-center">
+        Let's Build Something Amazing Together
+      </h2>
+      <i
+        class="justify-self-center fa-solid fa-minus inline-block text-7xl bg-gradient-to-br from-[#3f67b0] via-[#5651b7] to-[#55327f] bg-clip-text text-transparent"
+      >
+      </i>
+
+      <p class="text-center text-gray-400">
+        Ready to turn your ideas into reality? I'd love to hear about your
+        project.
+      </p>
+      <div
+        class="grid gap-4 grid-rows-2 grid-cols-2 text-white justify-center py-4 pr-85 pl-113"
+      >
+        <div>
+          <h1 class="text-lg font-semibold">
+            <i class="fa-solid fa-envelope"></i>
+            Email
+          </h1>
+          <p class="text-gray-400">alnacharcs99@gmail.com</p>
+        </div>
+        <div>
+          <h1 class="text-lg font-semibold">
+            <i class="fa-solid fa-phone"></i> Phone
+          </h1>
+          <p class="text-gray-400">000-000-0000</p>
+        </div>
+        <div>
+          <h1 class="text-lg font-semibold">
+            <i class="fa-solid fa-location-dot"></i> Location
+          </h1>
+          <p class="text-gray-400">St.Louis, MO</p>
+        </div>
+        <div class="text-lg font-semibold">
+          <h1 class="text-lg font-semibold pb-2">
+            <i class="fa-solid fa-share-nodes"></i> Connect
+          </h1>
+          <div class="gap-5 flex flex-row">
+            <a
+              href="https://www.linkedin.com/in/alnachar1999/"
+              target="_blank"
+              class="hover:bg-gray-950 border-white ring-1 rounded-full text-2xl"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a
+              href="https://github.com/nachar99"
+              target="_blank"
+              class="hover:bg-gray-850 border-white ring-1 rounded-full text-2xl"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a class="border-white ring-1 rounded-full text-2xl"
+              ><i class="fa-brands fa-twitter"></i
+            ></a>
+            <a class="border-white ring-1 rounded-full text-2xl"
+              ><i class="fa-brands fa-dribbble"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+      <div class="bg-black py-4 px-12 flex flex-row justify-between text-white">
+        <p>
+          © 2025 Abdul Al-Nachar. Crafting digital experiences with passion
+          and<br />
+          precision.
+        </p>
+        <a
+          href="#header"
+          class="border border-white rounded-full py-2 px-8 self-center"
+          ><i class="fa-solid fa-arrow-up"></i>Back to Top</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>
